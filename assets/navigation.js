@@ -15,6 +15,20 @@
     } else {
       main.append(nav);
       nav.dataset.placement = 'main-end';
+      // An empty landing page can have only main's min-height beneath an
+      // overlay header. Use that existing empty space, not a guessed header gap.
+      let frame;
+      const alignEnd = () => {
+        nav.style.marginTop = '0px';
+        const gap = Math.max(0, main.getBoundingClientRect().bottom - nav.getBoundingClientRect().bottom);
+        nav.style.marginTop = Math.ceil(gap) + 'px';
+      };
+      alignEnd();
+      window.addEventListener('resize', () => {
+        cancelAnimationFrame(frame);
+        frame = requestAnimationFrame(alignEnd);
+      });
+      window.addEventListener('load', alignEnd, {once:true});
     }
     template.remove();
   };
