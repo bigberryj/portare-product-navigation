@@ -1,0 +1,708 @@
+{
+  "rows": [
+    {
+      "case": "layout Dining Tables",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 388.8125,
+        "width": 390,
+        "height": 116,
+        "top": 388.8125,
+        "right": 390,
+        "bottom": 504.8125,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/accessories/",
+          "text": "← Previous Product\nAccessories",
+          "rect": {
+            "x": 16,
+            "y": 412.8125,
+            "width": 174,
+            "height": 68,
+            "top": 412.8125,
+            "right": 190,
+            "bottom": 480.8125,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/buffet-tables-30-x-72/",
+          "text": "Next Product →\nBuffet Tables / Action Stations",
+          "rect": {
+            "x": 200,
+            "y": 412.8125,
+            "width": 174,
+            "height": 68,
+            "top": 412.8125,
+            "right": 374,
+            "bottom": 480.8125,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Dining Tables",
+      "url": "https://portare.up.railway.app/product/buffet-tables-30-x-72/"
+    },
+    {
+      "case": "click previous back to Dining Tables",
+      "url": "https://portare.up.railway.app/product/the-portable-folding-kings-table/"
+    },
+    {
+      "case": "layout Buffet Tables / Action Stations",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 389.109375,
+        "width": 390,
+        "height": 116,
+        "top": 389.109375,
+        "right": 390,
+        "bottom": 505.109375,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/the-portable-folding-kings-table/",
+          "text": "← Previous Product\nDining Tables",
+          "rect": {
+            "x": 16,
+            "y": 413.109375,
+            "width": 174,
+            "height": 68,
+            "top": 413.109375,
+            "right": 190,
+            "bottom": 481.109375,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/custom-activation-stations/",
+          "text": "Next Product →\nCustom Activation Stations",
+          "rect": {
+            "x": 200,
+            "y": 413.109375,
+            "width": 174,
+            "height": 68,
+            "top": 413.109375,
+            "right": 374,
+            "bottom": 481.109375,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Buffet Tables / Action Stations",
+      "url": "https://portare.up.railway.app/product/custom-activation-stations/"
+    },
+    {
+      "case": "click previous back to Buffet Tables / Action Stations",
+      "url": "https://portare.up.railway.app/product/buffet-tables-30-x-72/"
+    },
+    {
+      "case": "layout Custom Activation Stations",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 388.859375,
+        "width": 390,
+        "height": 116,
+        "top": 388.859375,
+        "right": 390,
+        "bottom": 504.859375,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/buffet-tables-30-x-72/",
+          "text": "← Previous Product\nBuffet Tables / Action Stations",
+          "rect": {
+            "x": 16,
+            "y": 412.859375,
+            "width": 174,
+            "height": 68,
+            "top": 412.859375,
+            "right": 190,
+            "bottom": 480.859375,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/rectangle-30-x-72-meeting-seats-6/",
+          "text": "Next Product →\nMeeting Place",
+          "rect": {
+            "x": 200,
+            "y": 412.859375,
+            "width": 174,
+            "height": 68,
+            "top": 412.859375,
+            "right": 374,
+            "bottom": 480.859375,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Custom Activation Stations",
+      "url": "https://portare.up.railway.app/product/rectangle-30-x-72-meeting-seats-6/"
+    },
+    {
+      "case": "click previous back to Custom Activation Stations",
+      "url": "https://portare.up.railway.app/product/custom-activation-stations/"
+    },
+    {
+      "case": "layout Meeting Place",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 389.046875,
+        "width": 390,
+        "height": 116,
+        "top": 389.046875,
+        "right": 390,
+        "bottom": 505.046875,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/custom-activation-stations/",
+          "text": "← Previous Product\nCustom Activation Stations",
+          "rect": {
+            "x": 16,
+            "y": 413.046875,
+            "width": 174,
+            "height": 68,
+            "top": 413.046875,
+            "right": 190,
+            "bottom": 481.046875,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/cocktail-tables/",
+          "text": "Next Product →\nCocktail Tables",
+          "rect": {
+            "x": 200,
+            "y": 413.046875,
+            "width": 174,
+            "height": 68,
+            "top": 413.046875,
+            "right": 374,
+            "bottom": 481.046875,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Meeting Place",
+      "url": "https://portare.up.railway.app/product/cocktail-tables/"
+    },
+    {
+      "case": "click previous back to Meeting Place",
+      "url": "https://portare.up.railway.app/product/rectangle-30-x-72-meeting-seats-6/"
+    },
+    {
+      "case": "layout Cocktail Tables",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 389.359375,
+        "width": 390,
+        "height": 116,
+        "top": 389.359375,
+        "right": 390,
+        "bottom": 505.359375,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/rectangle-30-x-72-meeting-seats-6/",
+          "text": "← Previous Product\nMeeting Place",
+          "rect": {
+            "x": 16,
+            "y": 413.359375,
+            "width": 174,
+            "height": 68,
+            "top": 413.359375,
+            "right": 190,
+            "bottom": 481.359375,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/front-bar-30-x-96-x-48/",
+          "text": "Next Product →\nDrink Service",
+          "rect": {
+            "x": 200,
+            "y": 413.359375,
+            "width": 174,
+            "height": 68,
+            "top": 413.359375,
+            "right": 374,
+            "bottom": 481.359375,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Cocktail Tables",
+      "url": "https://portare.up.railway.app/product/front-bar-30-x-96-x-48/"
+    },
+    {
+      "case": "click previous back to Cocktail Tables",
+      "url": "https://portare.up.railway.app/product/cocktail-tables/"
+    },
+    {
+      "case": "layout Drink Service",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 388.515625,
+        "width": 390,
+        "height": 116,
+        "top": 388.515625,
+        "right": 390,
+        "bottom": 504.515625,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/cocktail-tables/",
+          "text": "← Previous Product\nCocktail Tables",
+          "rect": {
+            "x": 16,
+            "y": 412.515625,
+            "width": 174,
+            "height": 68,
+            "top": 412.515625,
+            "right": 190,
+            "bottom": 480.515625,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/theportarechair/",
+          "text": "Next Product →\nChairs",
+          "rect": {
+            "x": 200,
+            "y": 412.515625,
+            "width": 174,
+            "height": 68,
+            "top": 412.515625,
+            "right": 374,
+            "bottom": 480.515625,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Drink Service",
+      "url": "https://portare.up.railway.app/product/theportarechair/"
+    },
+    {
+      "case": "click previous back to Drink Service",
+      "url": "https://portare.up.railway.app/product/front-bar-30-x-96-x-48/"
+    },
+    {
+      "case": "layout Chairs",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 389.09375,
+        "width": 390,
+        "height": 116,
+        "top": 389.09375,
+        "right": 390,
+        "bottom": 505.09375,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/front-bar-30-x-96-x-48/",
+          "text": "← Previous Product\nDrink Service",
+          "rect": {
+            "x": 16,
+            "y": 413.09375,
+            "width": 174,
+            "height": 68,
+            "top": 413.09375,
+            "right": 190,
+            "bottom": 481.09375,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/custom-credenzas-for-storage-of-folding-event-furniture/",
+          "text": "Next Product →\nTransport & Storage",
+          "rect": {
+            "x": 200,
+            "y": 413.09375,
+            "width": 174,
+            "height": 68,
+            "top": 413.09375,
+            "right": 374,
+            "bottom": 481.09375,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Chairs",
+      "url": "https://portare.up.railway.app/product/custom-credenzas-for-storage-of-folding-event-furniture/"
+    },
+    {
+      "case": "click previous back to Chairs",
+      "url": "https://portare.up.railway.app/product/theportarechair/"
+    },
+    {
+      "case": "layout Transport & Storage",
+      "placement": "before-related",
+      "rect": {
+        "x": 0,
+        "y": 388.84375,
+        "width": 390,
+        "height": 116,
+        "top": 388.84375,
+        "right": 390,
+        "bottom": 504.84375,
+        "left": 0
+      },
+      "mainEnd": false,
+      "beforeRelated": true,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/theportarechair/",
+          "text": "← Previous Product\nChairs",
+          "rect": {
+            "x": 16,
+            "y": 412.84375,
+            "width": 174,
+            "height": 68,
+            "top": 412.84375,
+            "right": 190,
+            "bottom": 480.84375,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/accessories/",
+          "text": "Next Product →\nAccessories",
+          "rect": {
+            "x": 200,
+            "y": 412.84375,
+            "width": 174,
+            "height": 68,
+            "top": 412.84375,
+            "right": 374,
+            "bottom": 480.84375,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Transport & Storage",
+      "url": "https://portare.up.railway.app/accessories/"
+    },
+    {
+      "case": "click previous back to Transport & Storage",
+      "url": "https://portare.up.railway.app/product/custom-credenzas-for-storage-of-folding-event-furniture/"
+    },
+    {
+      "case": "layout Accessories",
+      "placement": "main-end",
+      "rect": {
+        "x": 0,
+        "y": 648,
+        "width": 390,
+        "height": 196,
+        "top": 648,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "mainEnd": true,
+      "beforeRelated": false,
+      "width": 390,
+      "overflow": 390,
+      "links": [
+        {
+          "href": "https://portare.up.railway.app/product/custom-credenzas-for-storage-of-folding-event-furniture/",
+          "text": "← Previous Product\nTransport & Storage",
+          "rect": {
+            "x": 16,
+            "y": 672,
+            "width": 174,
+            "height": 68,
+            "top": 672,
+            "right": 190,
+            "bottom": 740,
+            "left": 16
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(69, 69, 69)"
+        },
+        {
+          "href": "https://portare.up.railway.app/product/the-portable-folding-kings-table/",
+          "text": "Next Product →\nDining Tables",
+          "rect": {
+            "x": 200,
+            "y": 672,
+            "width": 174,
+            "height": 68,
+            "top": 672,
+            "right": 374,
+            "bottom": 740,
+            "left": 200
+          },
+          "hit": true,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(36, 36, 36)"
+        }
+      ]
+    },
+    {
+      "case": "click next Accessories",
+      "url": "https://portare.up.railway.app/product/the-portable-folding-kings-table/"
+    },
+    {
+      "case": "click previous back to Accessories",
+      "url": "https://portare.up.railway.app/accessories/"
+    },
+    {
+      "case": "excluded /"
+    },
+    {
+      "case": "excluded /contact-us-live-edge-design/"
+    },
+    {
+      "case": "excluded /product/portare-chair-dolly/"
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://portare.up.railway.app/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/the-portable-folding-kings-table/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/buffet-tables-30-x-72/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/the-portable-folding-kings-table/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/buffet-tables-30-x-72/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/custom-activation-stations/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/buffet-tables-30-x-72/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/custom-activation-stations/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/rectangle-30-x-72-meeting-seats-6/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/custom-activation-stations/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/rectangle-30-x-72-meeting-seats-6/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/cocktail-tables/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/rectangle-30-x-72-meeting-seats-6/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/cocktail-tables/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/front-bar-30-x-96-x-48/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/cocktail-tables/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/front-bar-30-x-96-x-48/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/theportarechair/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/front-bar-30-x-96-x-48/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/theportarechair/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/custom-credenzas-for-storage-of-folding-event-furniture/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/theportarechair/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/custom-credenzas-for-storage-of-folding-event-furniture/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/custom-credenzas-for-storage-of-folding-event-furniture/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/product/the-portable-folding-kings-table/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    },
+    {
+      "url": "https://portare.up.railway.app/contact-us-live-edge-design/",
+      "message": "e.get is not a function",
+      "stack": "TypeError: e.get is not a function\n    at https://portare.up.railway.app/wp-content/plugins/brizy-pro/public/editor-build/prod/js/preview.pro.min.js?ver=244-wp:1:6044\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7320\n    at Array.forEach (<anonymous>)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7309)\n    at Object.emit (https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:7680)\n    at https://portare.up.railway.app/wp-content/plugins/brizy/public/editor-build/prod/editor/js/preview.min.js?ver=383-wp:1:8052"
+    }
+  ]
+}
