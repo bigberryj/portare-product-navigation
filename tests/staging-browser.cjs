@@ -7,7 +7,7 @@ fs.mkdirSync(out,{recursive:true});
 const mode=process.env.PPN_BASELINE==='1'?'baseline':'installed';
 const device=process.env.PPN_DEVICE||'desktop';assert.ok(['desktop','phone'].includes(device));
 const rows=[],errors=[];
-const exclusions=['/','/contact-us-live-edge-design/','/product/the-portare-chair/'];
+const exclusions=['/','/contact-us-live-edge-design/','/product/portare-chair-dolly/'];
 function save(){fs.writeFileSync(path.join(out,mode+'-'+device+'.json'),JSON.stringify({rows,errors},null,2));}
 async function go(p,url){const response=await p.goto(url,{waitUntil:'load',timeout:60000});assert.equal(response.status(),200,url);await p.waitForTimeout(650);}
 function related(){return [...document.querySelectorAll('main h1,main h2,main h3,main h4,main p,main span')].find(e=>/^related\s+products$/i.test(e.textContent.trim()));}

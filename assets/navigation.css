@@ -4,4 +4,4 @@ main#main .ppn-navigation .ppn-link:hover{background:#454545;color:#fff;border-c
 main#main .ppn-navigation .ppn-link:focus-visible{outline:3px solid #b47725;outline-offset:4px}
 main#main .ppn-navigation .ppn-label{font-size:16px;font-weight:600;line-height:1.35}
 main#main .ppn-navigation .ppn-destination{font-size:13px;font-weight:400;line-height:1.4;opacity:.9}
-@media(max-width:600px){main#main .ppn-navigation{gap:10px;padding:24px 16px}main#main .ppn-navigation .ppn-link{flex:1 1 0;padding:12px 8px}main#main .ppn-navigation .ppn-label{font-size:14px}main#main .ppn-navigation .ppn-destination{font-size:12px}}
+@media(max-width:600px){main#main .ppn-navigation{gap:10px;padding:24px 16px}main#main .ppn-navigation .ppn-link{flex:1 1 0;padding:12px 8px}main#main .ppn-navigation .ppn-label{font-size:14px}main#main .ppn-navigation .ppn-destination{font-size:12px}main#main .ppn-navigation[data-placement="main-end"]{padding-bottom:104px}}

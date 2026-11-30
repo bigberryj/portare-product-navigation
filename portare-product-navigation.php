@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Portare Product Navigation
  * Description: Previous/Next navigation following the main pages in the Products menu.
- * Version: 0.1.1
+ * Version: 0.1.2
  * Requires PHP: 7.4
  * License: MIT
  */
@@ -57,8 +57,8 @@ function ppn_current() {
 
 add_action('wp_enqueue_scripts', static function () {
     if (!ppn_current()) { return; }
-    wp_enqueue_style('portare-product-navigation', plugins_url('assets/navigation.css', __FILE__), array(), '0.1.1');
-    wp_enqueue_script('portare-product-navigation', plugins_url('assets/navigation.js', __FILE__), array(), '0.1.1', true);
+    wp_enqueue_style('portare-product-navigation', plugins_url('assets/navigation.css', __FILE__), array(), '0.1.2');
+    wp_enqueue_script('portare-product-navigation', plugins_url('assets/navigation.js', __FILE__), array(), '0.1.2', true);
 });
 
 add_action('wp_footer', static function () {
