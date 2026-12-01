@@ -1,0 +1,7 @@
+main#main .ppn-navigation{box-sizing:border-box;display:flex;flex-direction:row;justify-content:center;align-items:stretch;gap:16px;width:100%;max-width:1200px;margin:0 auto;padding:32px 24px;clear:both;font-family:inherit}
+main#main .ppn-navigation .ppn-link{box-sizing:border-box;display:flex;flex:0 1 320px;min-width:0;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:68px;padding:14px 18px;border:1px solid #242424;border-radius:4px;background:#242424;color:#fff;text-align:center;text-decoration:none;line-height:1.35;transition:none;overflow-wrap:anywhere}
+main#main .ppn-navigation .ppn-link:hover{background:#454545;color:#fff;border-color:#454545}
+main#main .ppn-navigation .ppn-link:focus-visible{outline:3px solid #b47725;outline-offset:4px}
+main#main .ppn-navigation .ppn-label{font-size:16px;font-weight:600;line-height:1.35}
+main#main .ppn-navigation .ppn-destination{font-size:13px;font-weight:400;line-height:1.4;opacity:.9}
+@media(max-width:600px){main#main .ppn-navigation{gap:10px;padding:24px 16px}main#main .ppn-navigation .ppn-link{flex:1 1 0;padding:12px 8px}main#main .ppn-navigation .ppn-label{font-size:14px}main#main .ppn-navigation .ppn-destination{font-size:12px}main#main .ppn-navigation[data-placement="main-end"]{padding-bottom:104px}}
